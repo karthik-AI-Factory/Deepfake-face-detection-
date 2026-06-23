@@ -1,0 +1,17 @@
+venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+.env
+.env.*
+.git
+.gitignore
+project_checkpoints
+uploads
+datasets
+models
+Deepfake_Detection_Project_Report.docx
+Deepfake_Detection_Report_GRAG_AI_Factory.pdf
+*.backup

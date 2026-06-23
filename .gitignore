@@ -1,0 +1,55 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+*.egg-info/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model files (too large for GitHub)
+deepfake_model.h5
+*.h5
+*.hdf5
+
+# Large zip/archive files
+*.zip
+*.tar.gz
+*.rar
+
+# Dataset images (too large for GitHub)
+datasets/
+
+# Model backups
+*.backup
+deepfake_model_backup_*.h5
+deepfake_model_smoke.h5
+deepfake_model_test.h5
+deepfake_model_v2.h5
+deepfake_model_v3_smoke.h5
+
+# Logs
+*.log
+logs/
+
+# Local environment
+.env
+.env.local
+
+# Jupyter
+.ipynb_checkpoints/

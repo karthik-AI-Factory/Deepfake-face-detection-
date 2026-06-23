@@ -1,0 +1,24 @@
+# Core dependencies
+flask==3.0.0
+flask-cors==4.0.0
+werkzeug==3.0.1
+
+# Deep Learning
+tensorflow==2.15.0
+keras==2.15.0
+
+# Image processing
+opencv-python==4.9.0.80
+Pillow==10.2.0
+numpy==1.26.3
+scipy==1.11.4
+
+# Data handling
+pandas==2.1.4
+kagglehub==0.3.6
+
+# Progress and logging
+tqdm==4.66.1
+
+# Streamlit frontend
+streamlit==1.32.0
